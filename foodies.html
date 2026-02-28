@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodies</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome 5 (correct for fas icons) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light navigation-wrap">
+    <div class="container">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="image/foodies.png" class="site-logo" alt="Foodies Logo">
+      </a>
+
+      <!-- Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+      <div class="text-success fw-bold shadow">Foodies Restaurant</div>
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About Us</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#explore food">Explore Foods</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#review">Reviews</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#faq">FAQ</a>
+          </li>
+
+          <li class="nav-item">
+            <button class="btn btn-main ms-lg-3 mt-3 mt-lg-0">
+              1200 354 123
+            </button>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <section id="home">
+    <div class="container-fluid px-0 top-banner ">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5 col-md-6">
+            <h1 class="text-white">Good food choices are good investment </h1>
+            <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, consequuntur.
+            </p>
+            <div class="mt-4">
+              <button type="button" class="btn btn-success">Order now <i class="fas fa-shopping-cart"></i></button>
+              <button type="button" class="btn btn-dark">Order now <i class="fal fa-shopping-basket"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== Explore Food Section ===== -->
+  <section id="explore food" class="explore-section">
+
+    <!-- category buttons -->
+    <div class="category-menu">
+      <a href="#chinese">Chinese Food</a>
+      <a href="#fast">Fast Food</a>
+      <a href="#desi">Desi Food</a>
+    </div>
+
+    <!-- ================= Chinese ================= -->
+
+    <div id="chinese" class="food-menu">
+      <h2>Chinese Food</h2>
+
+      <div class="food-grid">
+
+        <div class="food-card">
+          <img src="image/chow main.png" alt="">
+          <h4>Chow Mein</h4>
+          <p class="price">Rs.900</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="food-card">
+          <img src="image/manchurian.png" alt="">
+          <h4>Manchurian</h4>
+          <p class="price">Rs.750</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="food-card">
+          <img src="image/fried rice.png" alt="">
+          <h4>Fried Rice</h4>
+          <p class="price">Rs.800</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ================= Fast Food ================= -->
+
+    <div id="fast" class="food-menu">
+      <h2>Fast Food</h2>
+
+      <div class="food-grid">
+
+        <div class="food-card">
+          <img src="image/chicken burger.png" alt="">
+          <h4>Burger</h4>
+          <p class="price">Rs.450</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+        <div class="food-card">
+          <img src="image/vegetable sandvick.png" alt="">
+          <h4>Vegetable Sandvick</h4>
+          <p class="price">Rs.400</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="food-card">
+          <img src="image/pizza.png" alt="">
+          <h4>Pizza</h4>
+          <p class="price">Rs.800</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="food-card">
+          <img src="image/french fries.png" alt="">
+          <h4>French Fries</h4>
+          <p class="price">Rs.300</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ================= Desi Food ================= -->
+
+    <div id="desi" class="food-menu">
+      <h2>Desi Food</h2>
+
+      <div class="food-grid">
+
+        <div class="food-card">
+          <img src="image/chicken biryani.png" alt="">
+          <h4>Chicken Biryani</h4>
+          <p class="price">Rs.450</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="food-card">
+          <img src="image/chicken kharahi.png" alt="">
+          <h4>Chicken Karahi</h4>
+          <p class="price">Rs.1600</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="food-card">
+          <img src="image/haleem.png" alt="">
+          <h4>Haleem</h4>
+          <p class="price">Rs.500</p>
+          <a href="#" class="order-btn">Order Now</a>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+  <!-- about us -->
+  <section id="about" class="about-section">
+
+    <div class="about-container">
+
+      <!-- left image -->
+      <div class="about-img">
+        <img src="image/about food.png" alt="about us">
+      </div>
+
+      <!-- right content -->
+      <div class="about-content">
+        <h2>About Our Restaurant</h2>
+
+        <p>
+          We serve fresh and delicious food made with quality ingredients.
+          Our mission is to give you the best taste and healthy meals in a
+          friendly environment.
+        </p>
+
+        <ul class="about-list">
+          <li>Fresh & Quality Food</li>
+          <li>Experienced Chefs</li>
+          <li>Fast & Friendly Service</li>
+          <li>Affordable Prices</li>
+        </ul>
+
+        <a href="#explore food" class="about-btn">Explore Our Menu</a>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- FAQ -->
+  <section id="faq" class="faq-section">
+
+    <div class="faq-container">
+
+      <h2 class="faq-title">Frequently Asked Questions</h2>
+
+      <details class="faq-item">
+        <summary>Do you use fresh ingredients?</summary>
+        <p>
+          Yes, we use fresh and high quality ingredients in all of our food
+          items to maintain taste and health standards.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>How can I place an order?</summary>
+        <p>
+          You can easily place an order by clicking the Order Now button
+          from our Explore Food section.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Do you offer home delivery?</summary>
+        <p>
+          Yes, we provide fast and reliable home delivery within selected areas.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Can I customize my food order?</summary>
+        <p>
+          Yes, you can request small custom changes while placing your order.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What are your opening hours?</summary>
+        <p>
+          We are open daily from 11:00 AM to 11:00 PM.
+        </p>
+      </details>
+
+    </div>
+
+  </section>
+  <!-- reveiw -->
+  <section id="review" class="review-section">
+
+    <div class="review-container">
+
+      <h2 class="review-title">Customer Reviews</h2>
+
+      <div class="review-grid">
+
+        <!-- review 1 -->
+        <div class="review-card">
+          <img src="image/ali khan.png" alt="">
+          <h4>Ali Khan</h4>
+
+          <div class="stars">
+            ★★★★☆
+          </div>
+
+          <p>
+            The food was very delicious and fresh.
+            I really loved the Chinese menu. Highly recommended.
+          </p>
+        </div>
+
+        <!-- review 2 -->
+        <div class="review-card">
+          <img src="image/ayesha malik.png" alt="">
+          <h4>Ayesha Malik</h4>
+
+          <div class="stars">
+            ★★★★★
+          </div>
+
+          <p>
+            Fast delivery and great taste.
+            Desi food was amazing and perfectly cooked.
+          </p>
+        </div>
+
+        <!-- review 3 -->
+        <div class="review-card">
+          <img src="image/usman shah.png" alt="">
+          <h4>Usman Shah</h4>
+
+          <div class="stars">
+            ★★★★☆
+          </div>
+
+          <p>
+            Very good service and friendly staff.
+            I will definitely order again.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- footer -->
+  <footer class="site-footer">
+
+    <div class="footer-container">
+
+      <div class="footer-box">
+        <h3>Foodie Restaurant</h3>
+        <p>
+          We serve fresh and delicious food with quality ingredients.
+          Your satisfaction is our first priority.
+        </p>
+      </div>
+
+      <div class="footer-box">
+        <h4>Follow Us</h4>
+
+        <div class="social-links">
+
+          <a href="https://www.tiktok.com/@uog.se.student" target="_blank">
+            <i class="fab fa-tiktok"></i>
+          </a>
+
+          <a href="https://www.instagram.com/m_shahbaz_uog" target="_blank">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="https://www.facebook.com/Muhammad Shahbaz" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="https://wa.me/923047733597" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Foodie Restaurant. All Rights Reserved.</p>
+    </div>
+
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
